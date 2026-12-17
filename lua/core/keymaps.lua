@@ -56,8 +56,8 @@ vim.keymap.set('n', 'N', 'Nzzzv', opts)
 -- ==========================================================================
 vim.keymap.set('n', '<Tab>', ':bnext<CR>', opts)
 vim.keymap.set('n', '<S-Tab>', ':bprevious<CR>', opts)
-vim.keymap.set('n', '<leader>x', ':bdelete!<CR>', desc(opts, 'Close current buffer'))
-vim.keymap.set('n', '<leader>b', '<cmd> enew <CR>', desc(opts, 'Open new empty buffer'))
+vim.keymap.set('n', '<leader>bc', ':bdelete!<CR>', desc(opts, 'Close current buffer'))
+vim.keymap.set('n', '<leader>bn', '<cmd> enew <CR>', desc(opts, 'Open new empty buffer'))
 
 -- ==========================================================================
 -- Editing & Indentation
